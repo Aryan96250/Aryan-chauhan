@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { Section } from './ui/Section';
 import { SkillGroup } from '../types';
 
@@ -10,6 +10,10 @@ const skillGroups: SkillGroup[] = [
   {
     category: "Libraries & UI",
     items: ["Tailwind CSS", "Bootstrap", "Angular Material", "Charts.js", "Socket.io"]
+  },
+  {
+    category: "Backend & AI",
+    items: ["Python", "Node.js", "Flask", "MongoDB", "SQL", "ChatGPT", "AI Coding"]
   },
   {
     category: "Tools & Platforms",
@@ -46,3 +50,5 @@ export const Skills: React.FC = () => {
     </section>
   );
 };
+
+

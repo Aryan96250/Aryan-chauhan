@@ -1,11 +1,11 @@
-import React from 'react';
+﻿import React from 'react';
 import { Section } from './ui/Section';
 import { ArrowUpRight, ArrowRight } from 'lucide-react';
 import { Project, Experience } from '../types';
 
 const projects: Project[] = [
   {
-    title: "Curico – AI Children’s App",
+    title: "Curico â€“ AI Childrenâ€™s App",
     category: "Mobile Application",
     description: "Built a secure Ionic + Vue.js app with a child-friendly UI and personalized AI-driven activities. Implemented content safety features and responsive design. Created automation scripts using Cypress for end-to-end testing.",
     tech: ["Ionic", "Vue.js", "AI Integration", "Cypress"],
@@ -13,7 +13,7 @@ const projects: Project[] = [
     link: "https://play.curico.ai"
   },
   {
-    title: "SplitLevel – Real Estate Platform",
+    title: "SplitLevel â€“ Real Estate Platform",
     category: "Blockchain & Web3",
     description: "Developed blockchain-based property ownership features with MetaMask integration. Enabled secure crypto and fiat payments using Stripe and handled smart contract interactions from decentralized transactions.",
     tech: ["Web3", "MetaMask", "Stripe", "Smart Contracts"],
@@ -21,7 +21,7 @@ const projects: Project[] = [
     link: "https://stage.splitlevel.co"
   },
   {
-    title: "Bloomtrak – Workforce System",
+    title: "Bloomtrak â€“ Workforce System",
     category: "SaaS Platform",
     description: "Built real-time dashboards with Charts.js and Socket.io for live updates. Implemented role-based access control for secure user management and added data-driven insights.",
     tech: ["Charts.js", "Socket.io", "RBAC", "Node.js"],
@@ -35,13 +35,21 @@ const projects: Project[] = [
     tech: ["Vue.js", "Java", "E-Commerce", "Web"],
     image: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=2670&auto=format&fit=crop",
     link: "https://xclusive-collections.com"
+  },
+  {
+    title: "Flask AI Chat Assistant",
+    category: "Backend & AI",
+    description: "Built an AI-powered chat assistant with Flask, Node.js, MongoDB, and SQL for structured data storage, fast API responses, and ChatGPT-style conversational workflows.",
+    tech: ["Python", "Flask", "Node.js", "MongoDB", "SQL", "ChatGPT"],
+    image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=2670&auto=format&fit=crop",
+    link: "#"
   }
 ];
 
 const experiences: Experience[] = [
   {
     company: "Tricky Web Solution Pvt Lmt",
-    role: "Software Developer - Angular",
+    role: "Full-Stack Developer",
     period: "Nov 2023 - Present",
     location: "Mohali, India",
     achievements: [
@@ -140,13 +148,13 @@ export const Work: React.FC = () => {
                   <div className="mb-2">
                     <span className="text-brand-400 text-sm font-bold tracking-wider uppercase mb-1 block">{exp.period}</span>
                     <h3 className="text-2xl font-bold text-white">{exp.role}</h3>
-                    <div className="text-lg text-zinc-400">{exp.company} <span className="text-zinc-600 mx-2">•</span> {exp.location}</div>
+                    <div className="text-lg text-zinc-400">{exp.company} <span className="text-zinc-600 mx-2">â€¢</span> {exp.location}</div>
                   </div>
                   
                   <ul className="space-y-4 mt-6">
                     {exp.achievements.map((item, i) => (
                       <li key={i} className="flex gap-4 text-zinc-400 leading-relaxed group">
-                        <span className="text-brand-500 mt-1.5 text-xs transition-transform group-hover:scale-150">●</span>
+                        <span className="text-brand-500 mt-1.5 text-xs transition-transform group-hover:scale-150">â—</span>
                         <span>{item}</span>
                       </li>
                     ))}
@@ -160,3 +168,5 @@ export const Work: React.FC = () => {
     </section>
   );
 };
+
+
